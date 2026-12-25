@@ -1,0 +1,13 @@
+# OpenTelemetry tracing: spans, W3C context and OTLP
+[package]
+name = "otel"
+version = "0.1.0"
+edition = "2026"
+
+[permissions]
+allow = []
+
+[permissions.test]
+allow = ["Time", "Rand"]
+
+[dependencies]

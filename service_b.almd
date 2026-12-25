@@ -2,9 +2,9 @@
 // a simulated-DB child span, and exports both.
 import http
 import json
-import self.otel
-import self.span
-import self.w3c
+import otel.otel
+import otel.span
+import otel.w3c
 import env
 
 type InventoryResp: Codec = { items: List[String], trace: String }

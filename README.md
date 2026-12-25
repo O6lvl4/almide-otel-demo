@@ -75,10 +75,10 @@ span ← otlp ← otel
 
 | module | responsibility | impure? |
 |---|---|---|
-| `src/span.almd` | what a span IS: the kind/value/status matrices and the span's own verbs | no |
-| `src/w3c.almd` | the W3C Trace Context header, inject and parse | no |
-| `src/otlp.almd` | the wire: proto3 mirror types and the domain→wire bridges | no |
-| `src/otel.almd` | the tracer: clock, id generation, and the socket | **yes** |
+| `packages/otel/src/span.almd` | what a span IS: the kind/value/status matrices and the span's own verbs | no |
+| `packages/otel/src/w3c.almd` | the W3C Trace Context header, inject and parse | no |
+| `packages/otel/src/otlp.almd` | the wire: proto3 mirror types and the domain→wire bridges | no |
+| `packages/otel/src/otel.almd` | the tracer: clock, id generation, and the socket | **yes** |
 
 | program | |
 |---|---|

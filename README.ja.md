@@ -75,10 +75,10 @@ span ← otlp ← otel
 
 | モジュール | 責務 | 副作用 |
 |---|---|---|
-| `src/span.almd` | spanとは何か：kind/value/statusのmatrixと、span自身の動詞 | なし |
-| `src/w3c.almd` | W3C Trace Contextヘッダのinject/parse | なし |
-| `src/otlp.almd` | ワイヤ：proto3ミラー型と、ドメイン→ワイヤの橋渡し | なし |
-| `src/otel.almd` | tracer：時計、ID生成、ソケット | **あり** |
+| `packages/otel/src/span.almd` | spanとは何か：kind/value/statusのmatrixと、span自身の動詞 | なし |
+| `packages/otel/src/w3c.almd` | W3C Trace Contextヘッダのinject/parse | なし |
+| `packages/otel/src/otlp.almd` | ワイヤ：proto3ミラー型と、ドメイン→ワイヤの橋渡し | なし |
+| `packages/otel/src/otel.almd` | tracer：時計、ID生成、ソケット | **あり** |
 
 | プログラム | |
 |---|---|
